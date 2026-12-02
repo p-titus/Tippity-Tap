@@ -2722,13 +2722,13 @@
       stripMaterial: !<reference.Material> b11ca733-f6a9-4796-bc44-7694223d07c8
       stripFootCm: 5.750000
       crestMinCm: !<float> 1.000000
-      crestMaxCm: 4.500000
+      crestMaxCm: !<float> 5.000000
       fanCrestFalloff: 0.800000
       starCrestFalloff: 0.600000
       fanEndFade: 0.280000
       fanEndHeight: 0.440000
-      fanTaperShape: 0.500000
-      fanCentreSwell: 0.400000
+      fanTaperShape: 0.600000
+      fanCentreSwell: 0.430000
       fanLeanDeg: !<float> 23.000000
       overlapGlow: !<float> 2.000000
       overlapSwell: 1.300000
@@ -2745,9 +2745,9 @@
       crestRiseSec: 0.080000
       crestFallSec: !<float> 1.000000
       blockTravelDelaySec: 0.090000
-      bandContrast: 2.300000
-      neighbourBlend: 0.030000
-      stripHueShiftDeg: !<float> 90.000000
+      bandContrast: 1.900000
+      neighbourBlend: 0.230000
+      stripHueShiftDeg: !<float> 64.000000
       stripLoudnessBoost: 0.450000
       stripSaturation: !<float> 1.000000
       useFilament: false

@@ -207,31 +207,31 @@
       value: 0.650000
     bottomColour:
       typeIdx: 4
-      value: {x: 0.107836, y: 0.501747, z: 1.000000}
+      value: {x: 0.113619, y: 0.734859, z: 1.000000}
     brightnessCurve:
       typeIdx: 1
-      value: 0.380000
+      value: 0.300000
     edgeAmount:
       typeIdx: 1
-      value: 0.540000
+      value: 0.440000
     edgeColour:
       typeIdx: 4
-      value: {x: 1.000000, y: 1.000000, z: 1.000000}
+      value: {x: 1.000000, y: 0.999832, z: 0.803632}
     edgeRest:
       typeIdx: 1
       value: 0.700000
     featherPx:
       typeIdx: 1
-      value: 2.000000
+      value: 3.750000
     maxBrightness:
       typeIdx: 1
       value: 1.200000
     middleColour:
       typeIdx: 4
-      value: {x: 1.000000, y: 0.630106, z: 0.973541}
+      value: {x: 0.514977, y: 0.354574, z: 1.000000}
     middleHeight:
       typeIdx: 1
-      value: 0.450000
+      value: 0.690000
     minBrightness:
       typeIdx: 1
       value: 0.500000
@@ -243,14 +243,14 @@
       value: 1.000000
     rimWidth:
       typeIdx: 1
-      value: 0.150000
+      value: 0.210000
     tailAmount:
       typeIdx: 1
-      value: 0.950000
+      value: 1.000000
     tailCurve:
       typeIdx: 1
       value: 1.720000
     topColour:
       typeIdx: 4
-      value: {x: 0.659678, y: 1.000000, z: 0.360006}
+      value: {x: 0.848234, y: 0.469535, z: 1.000000}
   Pass: !<reference> ee4164a9-dc0d-425b-a25a-68d1fb2ece6c
