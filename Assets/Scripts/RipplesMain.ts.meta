@@ -1,0 +1,515 @@
+- !<AssetImportMetadata/737e0413-4f5f-497f-affa-6db7968e7de9>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> d10f0160-f79c-42ab-a289-f14dca644209
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> d10f0160-f79c-42ab-a289-f14dca644209
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 739aa50e-6527-4eb2-93ac-3f98ec420161
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/739aa50e-6527-4eb2-93ac-3f98ec420161>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: d86bd246-7e1b-40dd-9669-057c5cbde362
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    analysis: false
+    anchorGlowMaterial: false
+    anchorToleranceCm: false
+    archCm: false
+    attackSec: false
+    bandContrast: false
+    beatEarlySec: false
+    beatEnergyMin: false
+    beatLateSec: false
+    blockTravelDelaySec: false
+    bokehAudioSwell: false
+    bokehBrightness: false
+    bokehCountMax: false
+    bokehCountMin: false
+    bokehLifeMaxSec: false
+    bokehLifeMinSec: false
+    bokehLiftMaxCm: false
+    bokehMaterial: false
+    bokehSinkCm: false
+    bokehSizeMaxCm: false
+    bokehSizeMinCm: false
+    bokehSpeedMaxCm: false
+    bokehSpeedMinCm: false
+    bokehSwayCm: false
+    bokehSwaySec: false
+    bokehWhiten: false
+    brightness: false
+    brightnessFalloff: false
+    colourMode: false
+    colourSmoothingSec: false
+    cooldownSec: false
+    crackleCm: false
+    crackleRate: false
+    crackleTips: false
+    crestFallSec: false
+    crestMaxCm: false
+    crestMinCm: false
+    crestRiseSec: false
+    directionOffsetDeg: false
+    dominance: false
+    edgeDropCm: false
+    fanCentreSwell: false
+    fanCrestFalloff: false
+    fanEndFade: false
+    fanEndFoot: false
+    fanEndHeight: false
+    fanLeanDeg: false
+    fanStartWidth: false
+    fanTaperShape: false
+    filamentBrightness: false
+    filamentWhiten: false
+    filamentWidthCm: false
+    glowBeatBrightness: false
+    glowBeatFadeSec: false
+    glowBeatRiseSec: false
+    glowBeatSize: false
+    glowHitBrightness: false
+    glowHitFadeSec: false
+    glowHitRiseSec: false
+    glowHitSize: false
+    glowRestBrightness: false
+    glowRestRadiusCm: false
+    glowTapBrightness: false
+    glowTapFadeSec: false
+    glowTapRiseSec: false
+    glowTapSize: false
+    highColor: false
+    lightTapEnergy: false
+    lowColor: false
+    maxRippleOpacity: false
+    maxTapReachCm: false
+    midColor: false
+    minReachRungs: false
+    neighbourBlend: false
+    objectMinHeightCm: false
+    obstacleRoot: false
+    obstacleRunUpCm: false
+    outerCoolFactor: false
+    overlapGlow: false
+    overlapSwell: false
+    overlapWidthCm: false
+    planeEdgeFeatherCm: false
+    probeSpacingCm: false
+    probesPerFrame: false
+    rayBeatStrength: false
+    rayBrightness: false
+    rayFadeSec: false
+    rayInsetCm: false
+    rayLengthCm: false
+    rayRiseSec: false
+    rayWhiten: false
+    rayWidthCm: false
+    restLevel: false
+    ringAngleDeg: false
+    ringCrestLeanDeg: false
+    rungSpacingCm: false
+    runtimeRoot: false
+    saturation: false
+    sectorDeg: false
+    shadowFeatherCm: false
+    shadowWiden: false
+    sourcePicker: false
+    splashEnergyInfluence: false
+    splashGain: false
+    splashMaxOpacity: false
+    splashSec: false
+    splashWidthCm: false
+    staleTimeSec: false
+    starCrestFalloff: false
+    starDepth: false
+    starPoints: false
+    starPushCm: false
+    starRungs: false
+    starSharpness: false
+    starTipFade: false
+    stopFeatherCm: false
+    stopPastCm: false
+    stripFootCm: false
+    stripHueShiftDeg: false
+    stripLoudnessBoost: false
+    stripMaterial: false
+    stripSaturation: false
+    stripTemplate: false
+    stripThicknessCm: false
+    sweepDelaySec: false
+    sweepMaxSec: false
+    sweepMinSec: false
+    tableDecor: false
+    tapSurface: false
+    useBokeh: false
+    useFilament: false
+    useObjectProbe: false
+    useRealSurfaces: false
+    useScan: false
+    useStrips: false
+    useTipRays: false
+    useWaveField: false
+    userHead: false
+    waveBend: false
+    waveShadowCm: false
+    waveShadowFloor: false
+    waveWrapCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - tapSurface: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      runtimeRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      stripTemplate: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      userHead: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      analysis: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      sourcePicker: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      obstacleRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      useRealSurfaces: true
+      maxTapReachCm: !<float> 90.000000
+      ringAngleDeg: !<float> 45.000000
+      tableDecor: !<reference.SceneObject[]>
+        []
+      useObjectProbe: true
+      probeSpacingCm: !<float> 5.000000
+      probesPerFrame: !<float> 8.000000
+      objectMinHeightCm: 1.500000
+      edgeDropCm: !<float> 3.000000
+      useScan: true
+      waveWrapCm: !<float> 3.000000
+      stopFeatherCm: !<float> 4.000000
+      stopPastCm: !<float> 1.000000
+      sweepMinSec: 0.600000
+      sweepMaxSec: 1.500000
+      useStrips: false
+      stripMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      stripFootCm: 2.500000
+      crestMinCm: 0.300000
+      crestMaxCm: !<float> 4.000000
+      fanCrestFalloff: 0.880000
+      starCrestFalloff: 0.800000
+      fanEndFade: 0.180000
+      fanEndHeight: 0.050000
+      fanTaperShape: !<float> 1.000000
+      fanCentreSwell: 0.350000
+      fanLeanDeg: !<float> 20.000000
+      overlapGlow: 1.500000
+      overlapSwell: 1.500000
+      overlapWidthCm: !<float> 3.000000
+      fanEndFoot: 0.250000
+      fanStartWidth: 0.450000
+      starRungs: !<float> 8.000000
+      ringCrestLeanDeg: !<float> 45.000000
+      starPoints: !<float> 8.000000
+      starDepth: 0.250000
+      starSharpness: 0.700000
+      starTipFade: 0.700000
+      starPushCm: 2.500000
+      crestRiseSec: 0.080000
+      crestFallSec: 0.450000
+      blockTravelDelaySec: 0.080000
+      bandContrast: 1.500000
+      neighbourBlend: 0.150000
+      stripHueShiftDeg: !<float> 35.000000
+      stripLoudnessBoost: 0.250000
+      stripSaturation: 0.300000
+      useFilament: true
+      filamentWidthCm: 0.500000
+      filamentWhiten: 0.600000
+      filamentBrightness: !<float> 1.000000
+      crackleCm: 0.600000
+      crackleRate: !<float> 15.000000
+      crackleTips: 0.700000
+      useTipRays: true
+      rayLengthCm: !<float> 7.000000
+      rayInsetCm: !<float> 2.000000
+      rayWidthCm: 1.500000
+      rayBrightness: !<float> 1.000000
+      rayWhiten: 0.500000
+      rayRiseSec: 0.100000
+      rayFadeSec: 0.600000
+      rayBeatStrength: 0.400000
+      useBokeh: true
+      bokehMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      bokehCountMin: !<float> 3.000000
+      bokehCountMax: !<float> 6.000000
+      bokehSizeMinCm: 0.400000
+      bokehSizeMaxCm: 1.200000
+      bokehLifeMinSec: !<float> 1.000000
+      bokehLifeMaxSec: !<float> 2.000000
+      bokehSpeedMinCm: 1.500000
+      bokehSpeedMaxCm: !<float> 3.000000
+      bokehLiftMaxCm: !<float> 3.000000
+      bokehSinkCm: 0.800000
+      bokehSwayCm: 0.300000
+      bokehSwaySec: 2.500000
+      bokehAudioSwell: 0.250000
+      bokehBrightness: !<float> 1.000000
+      bokehWhiten: 0.300000
+      anchorGlowMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      glowRestRadiusCm: !<float> 4.000000
+      glowRestBrightness: 0.100000
+      glowBeatBrightness: 0.250000
+      glowBeatSize: 1.100000
+      glowBeatRiseSec: 0.060000
+      glowBeatFadeSec: 0.350000
+      glowTapBrightness: 0.550000
+      glowTapSize: 1.250000
+      glowTapRiseSec: 0.050000
+      glowTapFadeSec: 0.600000
+      glowHitBrightness: 0.900000
+      glowHitSize: 1.500000
+      glowHitRiseSec: 0.050000
+      glowHitFadeSec: 0.900000
+      anchorToleranceCm: !<float> 8.000000
+      staleTimeSec: !<float> 10.000000
+      rungSpacingCm: !<float> 6.000000
+      minReachRungs: !<float> 2.000000
+      beatEarlySec: 0.120000
+      beatLateSec: 0.150000
+      lightTapEnergy: 0.450000
+      beatEnergyMin: 0.500000
+      brightnessFalloff: 0.850000
+      sweepDelaySec: 0.060000
+      attackSec: 0.120000
+      cooldownSec: 2.200000
+      outerCoolFactor: 0.400000
+      restLevel: 0.120000
+      planeEdgeFeatherCm: !<float> 6.000000
+      obstacleRunUpCm: 2.500000
+      brightness: 0.140000
+      maxRippleOpacity: 0.300000
+      lowColor: !<Vec3> {x: 1.000000, y: 0.350000, z: 0.500000}
+      midColor: !<Vec3> {x: 0.300000, y: 1.000000, z: 0.700000}
+      highColor: !<Vec3> {x: 0.450000, y: 0.600000, z: 1.000000}
+      colourMode: dominant
+      dominance: !<float> 4.000000
+      saturation: 1.300000
+      colourSmoothingSec: 0.250000
+      sectorDeg: !<float> 38.000000
+      directionOffsetDeg: !<float> 0.000000
+      archCm: 3.500000
+      stripThicknessCm: 0.900000
+      shadowWiden: 0.120000
+      shadowFeatherCm: !<float> 3.000000
+      useWaveField: false
+      waveBend: !<float> 1.000000
+      waveShadowCm: !<float> 2.000000
+      waveShadowFloor: 0.150000
+      splashGain: 1.500000
+      splashMaxOpacity: 0.600000
+      splashWidthCm: 3.500000
+      splashSec: 0.600000
+      splashEnergyInfluence: !<float> 1.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">RipplesMain - taps, anchors, ripples</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input SceneObject tapSurface {"hint":"PLACEHOLDER_Plane: the imaginary tap surface (gets a SIK Interactable + collider)."}'
+    - '// @input SceneObject runtimeRoot {"hint":"Parent for runtime-created anchor visuals (RipplesRuntime)."}'
+    - '// @input SceneObject stripTemplate {"hint":"PLACEHOLDER_StripTemplate: built-in plane primitive; each rung is a chain of these thin flat strips."}'
+    - '// @input SceneObject userHead {"hint":"Head/camera object. Ripples travel away from it, along the horizontal direction to each anchor. Falls back to the world origin."}'
+    - '// @input AssignableType_1 analysis {"hint":"Audio playback + analysis."}'
+    - '// @input AssignableType_2 sourcePicker {"hint":"The audio source pills. A press on a pill is not a tap on the surface. Leave empty if there are no pills."}'
+    - '// @input SceneObject obstacleRoot {"hint":"Parent of the obstacle objects (each child carries a RipplesObstacle script). Leave empty for no obstacles."}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Real surfaces"}'
+    - '// @input bool useRealSurfaces = true {"hint":"On: tap any real surface (World Query) and the table, its outline and the obstacles are hidden. Off: the table plane as before (the LEAF tests need this off). Read at start."}'
+    - '// @input float maxTapReachCm = 90 {"hint":"Max Tap Reach (cm): taps on real surfaces farther than this from the head are ignored, because a hand could not reach them.", "widget":"slider", "min":40, "max":200, "step":5}'
+    - '// @input float ringAngleDeg = 45 {"hint":"Ring Angle (degrees from horizontal): surfaces tilted this much or more get rings; flatter ones get fans.", "widget":"slider", "min":20, "max":70, "step":1}'
+    - '// @input SceneObject[] tableDecor {"hint":"Extra table objects to hide while Use Real Surfaces is on (the plane outline). The tap plane and obstacles are hidden anyway."}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"Real objects (level surfaces only: ripples fade at edges and meet objects as they do on the table)"}'
+    - '// @input bool useObjectProbe = true {"hint":"After a new anchor on a level surface, look for objects and edges round it. Off = ripples ignore them."}'
+    - '// @input float probeSpacingCm = 5 {"hint":"Probe Spacing (cm): distance between the points tested. Smaller finds smaller objects but takes more hit tests.", "widget":"slider", "min":3, "max":8, "step":0.5}'
+    - '// @input float probesPerFrame = 8 {"hint":"Probes Per Frame: hit tests started each frame. Higher = objects appear sooner, more work per frame.", "widget":"slider", "min":2, "max":24, "step":1}'
+    - "// @input float objectMinHeightCm = 1.5 {\"hint\":\"Object Min Height (cm): a hit this far above the anchor's surface counts as an object.\", \"widget\":\"slider\", \"min\":0.8, \"max\":4, \"step\":0.1}"
+    - "// @input float edgeDropCm = 3 {\"hint\":\"Edge Drop (cm): a hit this far below the anchor's surface counts as an edge.\", \"widget\":\"slider\", \"min\":2, \"max\":10, \"step\":0.5}"
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Scan and sweep"}'
+    - '// @input bool useScan = true {"hint":"On: after a new anchor a sweep line scans outwards and ripples stop where it meets something. Replaces the object probe, wave field, strip shadow and crash. Probe Spacing, Probes Per Frame, Object Min Height and Edge Drop still apply. Applies to new anchors."}'
+    - '// @input float waveWrapCm = 3 {"hint":"Wave Wrap (cm): how far a wave spills round the edge of an obstacle into the blocked side. 0 = none.", "widget":"slider", "min":0, "max":10, "step":0.5}'
+    - '// @input float stopFeatherCm = 4 {"hint":"Stop Feather (cm): how far before an obstacle or edge a wave starts to melt away. Higher = softer, with a wider gap.", "widget":"slider", "min":0, "max":10, "step":0.5}'
+    - '// @input float stopPastCm = 1 {"hint":"Stop Past (cm): how far past its stop a wave has faded out completely.", "widget":"slider", "min":0, "max":4, "step":0.25}'
+    - '// @input float sweepMinSec = 0.6 {"hint":"Sweep Min (seconds): the sweep line never arrives sooner than this.", "widget":"slider", "min":0.2, "max":3, "step":0.1}'
+    - '// @input float sweepMaxSec = 1.5 {"hint":"Sweep Max (seconds): the scan stops waiting here; anything still unknown counts as open.", "widget":"slider", "min":0.5, "max":5, "step":0.1}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Wave strips"}'
+    - '// @input bool useStrips {"hint":"On: each rung is one strip (a flat foot with an audio-driven crest) in place of the ribbons and blocks, and walls show stars. Off: ribbons, blocks and rings. Applies to new anchors."}'
+    - '// @input Asset.Material stripMaterial {"hint":"Your wave strip shader material. Empty = the ribbon material, as a stand-in. Read when an anchor is created."}'
+    - '// @input float stripFootCm = 2.5 {"hint":"Strip Foot (cm): how far the flat part trails back from the leading edge.", "widget":"slider", "min":0.5, "max":6, "step":0.25}'
+    - '// @input float crestMinCm = 0.8 {"hint":"Crest Min (cm): crest height where the band is silent, on the first strip.", "widget":"slider", "min":0, "max":3, "step":0.1}'
+    - '// @input float crestMaxCm = 6 {"hint":"Crest Max (cm): crest height where the band is at full level, on the first strip.", "widget":"slider", "min":0.5, "max":10, "step":0.25}'
+    - '// @input float fanCrestFalloff = 0.88 {"hint":"Fan Crest Falloff: on fans, each strip further out has a crest this much as tall as the one before. Higher = taller outer crests.", "widget":"slider", "min":0.5, "max":1, "step":0.01}'
+    - '// @input float starCrestFalloff = 0.8 {"hint":"Star Crest Falloff: the same for wall stars.", "widget":"slider", "min":0.5, "max":1, "step":0.01}'
+    - '// @input float fanEndFade = 0.08 {"hint":"Fan End Fade: the share of a fan strip, at each end, over which its light fades out. Lower = the edge line reads closer to the tips.", "widget":"slider", "min":0.02, "max":0.45, "step":0.01}'
+    - "// @input float fanEndHeight = 0.05 {\"hint\":\"Fan End Height: a fan crest's height at its two ends, as a share of its height in the middle. 1 = no taper.\", \"widget\":\"slider\", \"min\":0, \"max\":1, \"step\":0.01}"
+    - '// @input float fanTaperShape = 1 {"hint":"Fan Taper Shape: the curve from the middle of a fan down to its ends. 1 = about half height midway; higher = a narrower peak; lower = a broader one.", "widget":"slider", "min":0.3, "max":3, "step":0.05}'
+    - '// @input float fanCentreSwell = 0.35 {"hint":"Fan Centre Swell: how much the overall loudness lifts the middle of a fan, never past Crest Max. 0 = the bands alone.", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @input float fanLeanDeg = 20 {"hint":"Fan Lean (degrees): how far each fan crest leans outwards from straight up. The base stays where it is; the top edge moves out. 0 = upright. Small steps are subtle. Tap a new spot after changing it.", "widget":"slider", "min":0, "max":60, "step":1}'
+    - '// @input float overlapGlow = 1.5 {"hint":"Overlap Glow: where strips from two different tap points cross, their light rises by up to this much (1.5 = two and a half times as bright). 0 = no change.", "widget":"slider", "min":0, "max":3, "step":0.05}'
+    - '// @input float overlapSwell = 1.5 {"hint":"Overlap Swell: where strips from two different tap points cross, their crests rise to at most this multiple of their height. 1 = no change.", "widget":"slider", "min":1, "max":2, "step":0.05}'
+    - '// @input float overlapWidthCm = 3 {"hint":"Overlap Width (cm): strips this close to each other count as crossing, fully so when they meet. Wider = a broader knot.", "widget":"slider", "min":0.5, "max":8, "step":0.25}'
+    - "// @input float fanEndFoot = 0.25 {\"hint\":\"Fan End Foot: the width of a fan's flat foot at its ends, as a share of its width in the middle. 1 = even width.\", \"widget\":\"slider\", \"min\":0, \"max\":1, \"step\":0.01}"
+    - '// @input float fanStartWidth = 0.45 {"hint":"Fan Start Width: how wide the first strips of a fan are, as a share of its full width. 0.45 = as before (narrow and pointy at the start); 1 = as wide near the tap as at the far end. Tap a new spot after changing it.", "widget":"slider", "min":0.3, "max":1, "step":0.01}'
+    - '// @input float starRungs = 8 {"hint":"Star Rungs: how many strips a wall star has, which sets its size. Fans use the whole ladder. Tap a new spot after changing it.", "widget":"slider", "min":2, "max":14, "step":1}'
+    - '// @input float ringCrestLeanDeg = 45 {"hint":"Ring Crest Lean (degrees): wall crests lean this far outwards so their height shows head-on. 0 = straight out from the wall. Fans stay upright.", "widget":"slider", "min":0, "max":75, "step":1}'
+    - '// @input float starPoints = 5 {"hint":"Star Points: petals of the wall flower, one audio band each (8 = exactly one per band; other numbers spread the bands round). Bass at the bottom.", "widget":"slider", "min":3, "max":12, "step":1}'
+    - '// @input float starDepth = 0.3 {"hint":"Star Depth (petal notch): how far the notches between petals sit in from the petal tops. 0 = a plain circle, 0.2 = a daisy, 0.4 = a clover.", "widget":"slider", "min":0, "max":0.6, "step":0.01}'
+    - '// @input float starSharpness = 0.7 {"hint":"Star Sharpness (notch shape): 0 = soft, scalloped petals, 1 = round petals pinched to a point between them.", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @input float starTipFade = 0.7 {"hint":"Star Tip Fade: how far the outer strips dissolve at their tips. The inner strips stay crisp. 0 = no fade.", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - "// @input float starPushCm = 2.5 {\"hint\":\"Star Push (cm): how far the star's outline moves outwards where the music is at full level, on the first strip. 0 = the outline stays still.\", \"widget\":\"slider\", \"min\":0, \"max\":4, \"step\":0.1}"
+    - '// @input float crestRiseSec = 0.08 {"hint":"Crest Rise (seconds): about how long the crest takes to rise to a louder level. Lower = snappier on taps and beats.", "widget":"slider", "min":0, "max":0.5, "step":0.01}'
+    - '// @input float crestFallSec = 0.45 {"hint":"Crest Fall (seconds): about how long the crest takes to settle to a quieter level. Higher = calmer.", "widget":"slider", "min":0, "max":1.5, "step":0.05}'
+    - '// @input float blockTravelDelaySec = 0.08 {"label":"Travel Delay (s)", "hint":"Travel Delay (seconds): each strip further out shows the audio from this much earlier, so the music visibly travels outward. 0 = every rung shows the same audio.", "widget":"slider", "min":0, "max":0.3, "step":0.01}'
+    - '// @input float bandContrast = 1.5 {"hint":"Band Contrast: how far each audio band stands out from the average of all of them, along a strip. Higher = loud and quiet parts differ more, and the crest changes more. 0.6 = the earlier fixed value.", "widget":"slider", "min":0.6, "max":2.5, "step":0.1}'
+    - '// @input float neighbourBlend = 0.15 {"label":"Neighbor Blend", "hint":"Neighbor Blend: how much of each audio band comes from each of its two neighbors. Lower keeps bands more distinct. 0.25 = the earlier fixed value.", "widget":"slider", "min":0, "max":0.25, "step":0.01}'
+    - "// @input float stripHueShiftDeg = 35 {\"hint\":\"Strip Hue Shift (degrees): the strip material's colours rotate up to this far, one way when the bass leads and the other when the treble does, eased over about a second. 0 = the material's colours stay fixed.\", \"widget\":\"slider\", \"min\":0, \"max\":90, \"step\":1}"
+    - "// @input float stripLoudnessBoost = 0.25 {\"hint\":\"Strip Loudness Boost: the material's Max Brightness and Edge Amount rise by up to this share with the overall level. Quiet passages settle back. 0 = off.\", \"widget\":\"slider\", \"min\":0, \"max\":1, \"step\":0.05}"
+    - '// @input float stripSaturation = 0.3 {"hint":"Strip Saturation: the strip colours gain up to this much saturation as the music gets louder. 0 = off.", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Filament"}'
+    - '// @input bool useFilament = true {"hint":"On: a thin line of light runs along the top edge of the outermost lit strip. It flashes as a tap or beat reaches that strip and fades with it. Needs Use Strips. Uses the ribbon material (your rung shader)."}'
+    - "// @input float filamentWidthCm = 0.5 {\"hint\":\"Filament Width (cm): the ribbon's width. The shader's soft edges take up much of it.\", \"widget\":\"slider\", \"min\":0.1, \"max\":2, \"step\":0.05}"
+    - "// @input float filamentWhiten = 0.6 {\"hint\":\"Filament Whiteness: 0 = the strip material's Top Colour, 1 = white.\", \"widget\":\"slider\", \"min\":0, \"max\":1, \"step\":0.05}"
+    - '// @input float filamentBrightness = 1 {"hint":"Filament Brightness.", "widget":"slider", "min":0, "max":2, "step":0.05}'
+    - '// @input float crackleCm = 0.6 {"hint":"Crackle (cm): the farthest the filament is jittered sideways, at full treble. Quiet passages stay smooth. 0 = always smooth.", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @input float crackleRate = 15 {"hint":"Crackle Rate: new jitter shapes per second. 0 = the shape holds still. Lower is calmer.", "widget":"slider", "min":0, "max":30, "step":1}'
+    - "// @input float crackleTips = 0.7 {\"hint\":\"Crackle At Tips: 0 = the same all along the line, 1 = only at a star's tips or a fan's ends.\", \"widget\":\"slider\", \"min\":0, \"max\":1, \"step\":0.05}"
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Tip rays"}'
+    - "// @input bool useTipRays = true {\"hint\":\"On: a straight, soft ray fades in at every tip of a wall star when a tap or a strong beat's wave arrives. Needs Use Strips. Uses the ribbon material (your rung shader).\"}"
+    - '// @input float rayLengthCm = 7 {"hint":"Ray Length (cm): from where a ray starts, inside the tip, to its end.", "widget":"slider", "min":3, "max":12, "step":0.5}'
+    - '// @input float rayInsetCm = 2 {"hint":"Ray Inset (cm): how far inside the tip a ray starts, which hides the join.", "widget":"slider", "min":0, "max":5, "step":0.5}'
+    - "// @input float rayWidthCm = 1.5 {\"hint\":\"Ray Width (cm): the ribbon's width up to the tip. It tapers to a fine end. The shader's soft edges take up much of it.\", \"widget\":\"slider\", \"min\":0.3, \"max\":3, \"step\":0.1}"
+    - '// @input float rayBrightness = 1 {"hint":"Ray Brightness.", "widget":"slider", "min":0, "max":2, "step":0.05}'
+    - "// @input float rayWhiten = 0.5 {\"hint\":\"Ray Whiteness: 0 = the strip material's Top Colour, 1 = white.\", \"widget\":\"slider\", \"min\":0, \"max\":1, \"step\":0.05}"
+    - '// @input float rayRiseSec = 0.1 {"hint":"Ray Rise (seconds): about how long a ray takes to appear.", "widget":"slider", "min":0.03, "max":0.5, "step":0.01}'
+    - '// @input float rayFadeSec = 0.6 {"hint":"Ray Fade (seconds): about how long a ray takes to fade away.", "widget":"slider", "min":0.2, "max":1.5, "step":0.05}'
+    - '// @input float rayBeatStrength = 0.4 {"hint":"Ray Beat Strength: how strong a beat must be to light the rays. 0 = every beat, 1 = only the biggest. Taps always do.", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Bokeh"}'
+    - '// @input bool useBokeh = true {"hint":"On: soft discs leave the top edge of each strip a new tap or beat reaches, drift a few cm, sway and fade. Needs Use Strips."}'
+    - '// @input Asset.Material bokehMaterial {"hint":"Your bokeh material (see devpost/bokeh-shader-recipe.md). Empty = a soft stand-in. Read when an anchor is created."}'
+    - '// @input float bokehCountMin = 6 {"hint":"Count Min: Discs in one puff for a barely-registering hit.", "widget":"slider", "min":1, "max":12, "step":1}'
+    - '// @input float bokehCountMax = 12 {"hint":"Count Max: Discs in one puff for a full tap or a strong beat. One anchor shows at most 96.", "widget":"slider", "min":1, "max":20, "step":1}'
+    - '// @input float bokehSizeMinCm = 0.5 {"hint":"Size Min (cm): The treble discs, the smallest.", "widget":"slider", "min":0.1, "max":2, "step":0.1}'
+    - '// @input float bokehSizeMaxCm = 1.8 {"hint":"Size Max (cm): The bass discs, the largest. Each disc is also up to a quarter bigger or smaller.", "widget":"slider", "min":0.2, "max":3, "step":0.1}'
+    - '// @input float bokehLifeMinSec = 2.5 {"hint":"Life Min (seconds): The shortest-lived discs.", "widget":"slider", "min":0.4, "max":6, "step":0.1}'
+    - '// @input float bokehLifeMaxSec = 4 {"hint":"Life Max (seconds): The longest-lived discs.", "widget":"slider", "min":0.4, "max":6, "step":0.1}'
+    - '// @input float bokehSpeedMinCm = 8 {"hint":"Speed Min (cm per second): Slowest push at the moment of the puff. Drag stops the push within about 0.3 seconds, so a disc travels about 0.3 times its speed.", "widget":"slider", "min":0, "max":20, "step":0.5}'
+    - '// @input float bokehSpeedMaxCm = 16 {"hint":"Speed Max (cm per second): Fastest push. A stronger tap or beat pushes harder.", "widget":"slider", "min":0, "max":20, "step":0.5}'
+    - '// @input float bokehLiftMaxCm = 5 {"hint":"Lift Max (cm): A disc never rises more than this off the surface after the puff. On walls, this is towards you.", "widget":"slider", "min":0, "max":10, "step":0.5}'
+    - '// @input float bokehSinkCm = 0.8 {"hint":"Sink (cm per second): How fast a disc sinks with gravity once the push has slowed. On a wall it drifts down the wall. 0 = hangs in the air.", "widget":"slider", "min":0, "max":3, "step":0.1}'
+    - '// @input float bokehSwayCm = 0.3 {"hint":"Sway (cm): How far a disc sways to each side. A little wider while its band is loud.", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @input float bokehSwaySec = 2.5 {"hint":"Sway Time (seconds): Time for one sway there and back. Longer is calmer.", "widget":"slider", "min":1, "max":6, "step":0.1}'
+    - "// @input float bokehAudioSwell = 0.25 {\"hint\":\"Audio Swell: How much its audio band changes a disc's size. 0 = steady.\", \"widget\":\"slider\", \"min\":0, \"max\":0.6, \"step\":0.05}"
+    - '// @input float bokehBrightness = 1 {"hint":"Brightness: Bokeh brightness.", "widget":"slider", "min":0, "max":2, "step":0.05}'
+    - "// @input float bokehWhiten = 0.3 {\"hint\":\"Whiteness: 0 = the band's colour (Low, Mid and High Color above), 1 = white. Raise it if the blues look faint.\", \"widget\":\"slider\", \"min\":0, \"max\":1, \"step\":0.05}"
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Anchor glow"}'
+    - '// @input Asset.Material anchorGlowMaterial {"hint":"Your anchor glow material (see devpost/anchor-glow-shader-recipe.md). Empty = a plain square placeholder."}'
+    - '// @input float glowRestRadiusCm = 4 {"label":"Radius (cm)", "hint":"Radius of the glow at rest. The sizes below multiply it.", "widget":"slider", "min":1, "max":10, "step":0.25}'
+    - '// @input float glowRestBrightness = 0.1 {"label":"Rest Brightness", "hint":"Opacity between pulses while the anchor is live. 0 = dark.", "widget":"slider", "min":0, "max":0.5, "step":0.01}'
+    - '// @ui {"widget":"label", "label":"Beat"}'
+    - '// @input float glowBeatBrightness = 0.25 {"label":"Beat Brightness", "hint":"Opacity at the top of the pulse for a beat.", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @input float glowBeatSize = 1.1 {"label":"Beat Size", "hint":"Radius at the top of the pulse for a beat, as a multiple of Radius.", "widget":"slider", "min":1, "max":2.5, "step":0.05}'
+    - '// @input float glowBeatRiseSec = 0.06 {"label":"Beat Rise (s)", "hint":"Seconds to reach the top for a beat.", "widget":"slider", "min":0.01, "max":0.4, "step":0.01}'
+    - '// @input float glowBeatFadeSec = 0.35 {"label":"Beat Fade (s)", "hint":"Seconds to settle back after a beat.", "widget":"slider", "min":0.1, "max":2, "step":0.05}'
+    - '// @ui {"widget":"label", "label":"Tap"}'
+    - '// @input float glowTapBrightness = 0.55 {"label":"Tap Brightness", "hint":"Opacity at the top of the pulse for a tap off the beat.", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @input float glowTapSize = 1.25 {"label":"Tap Size", "hint":"Radius at the top of the pulse for a tap off the beat, as a multiple of Radius.", "widget":"slider", "min":1, "max":2.5, "step":0.05}'
+    - '// @input float glowTapRiseSec = 0.05 {"label":"Tap Rise (s)", "hint":"Seconds to reach the top for a tap off the beat.", "widget":"slider", "min":0.01, "max":0.4, "step":0.01}'
+    - '// @input float glowTapFadeSec = 0.6 {"label":"Tap Fade (s)", "hint":"Seconds to settle back after a tap off the beat.", "widget":"slider", "min":0.1, "max":2, "step":0.05}'
+    - '// @ui {"widget":"label", "label":"On-beat Tap"}'
+    - '// @input float glowHitBrightness = 0.9 {"label":"On-beat Tap Brightness", "hint":"Opacity at the top of the pulse for a tap on the beat.", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @input float glowHitSize = 1.5 {"label":"On-beat Tap Size", "hint":"Radius at the top of the pulse for a tap on the beat, as a multiple of Radius.", "widget":"slider", "min":1, "max":2.5, "step":0.05}'
+    - '// @input float glowHitRiseSec = 0.05 {"label":"On-beat Tap Rise (s)", "hint":"Seconds to reach the top for a tap on the beat.", "widget":"slider", "min":0.01, "max":0.4, "step":0.01}'
+    - '// @input float glowHitFadeSec = 0.9 {"label":"On-beat Tap Fade (s)", "hint":"Seconds to settle back after a tap on the beat.", "widget":"slider", "min":0.1, "max":2, "step":0.05}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float anchorToleranceCm = 12 {"hint":"The hit/new distance (cm). A tap within it of a live anchor is a hit; beyond it is a new anchor. Live anchors are always at least this far apart.", "widget":"slider", "min":4, "max":30, "step":0.5}'
+    - '// @input float staleTimeSec = 10 {"hint":"Seconds without a tap before an anchor goes stale and fades.", "widget":"slider", "min":2, "max":60, "step":0.5}'
+    - '// @input float rungSpacingCm = 6 {"hint":"Even distance (cm) between rungs of the fixed ladder.", "widget":"slider", "min":3, "max":12, "step":0.5}'
+    - '// @input float minReachRungs = 2 {"hint":"How many rungs a barely-registering tap or beat still lights (a full-strength one lights them all).", "widget":"slider", "min":1, "max":6, "step":0.25}'
+    - '// @input float beatEarlySec = 0.12 {"hint":"Beat Window Early (seconds): a tap this long or less BEFORE a beat counts as on the beat. It responds at once as a light tap and is boosted when the beat arrives.", "widget":"slider", "min":0, "max":0.3, "step":0.01}'
+    - '// @input float beatLateSec = 0.15 {"hint":"Beat Window Late (seconds): a tap this long or less AFTER a beat counts as on the beat.", "widget":"slider", "min":0, "max":0.3, "step":0.01}'
+    - "// @input float lightTapEnergy = 0.45 {\"hint\":\"Energy of a light tap that is NOT on a beat (0..1). In the preview every click has the same force, so this is what 'light' means. An on-beat tap is always full energy.\", \"widget\":\"slider\", \"min\":0.2, \"max\":0.8, \"step\":0.05}"
+    - '// @input float beatEnergyMin = 0.5 {"hint":"Energy of the weakest beat (0..1). Stronger beats go up to 1.", "widget":"slider", "min":0.2, "max":0.9, "step":0.05}'
+    - '// @input float brightnessFalloff = 0.85 {"hint":"Brightness multiplier per rung going outwards: rung n is this^(n-1) as bright as rung 1.", "widget":"slider", "min":0.6, "max":1, "step":0.01}'
+    - '// @input float sweepDelaySec = 0.06 {"hint":"Seconds between one rung lighting and the next (the light-up sweep, near to far).", "widget":"slider", "min":0.01, "max":0.25, "step":0.01}'
+    - '// @input float attackSec = 0.12 {"hint":"Seconds for a rung to rise to full brightness. Keep this much shorter than the cooldown.", "widget":"slider", "min":0.03, "max":0.5, "step":0.01}'
+    - '// @input float cooldownSec = 2.2 {"hint":"Cooldown: seconds for the nearest rung to fade out after the last tap or beat (no tap, no beat).", "widget":"slider", "min":0.4, "max":8, "step":0.1}'
+    - "// @input float outerCoolFactor = 0.4 {\"hint\":\"The outermost rung cools in this fraction of the nearest rung's time, so outer rungs fade first.\", \"widget\":\"slider\", \"min\":0.15, \"max\":1, \"step\":0.05}"
+    - '// @input float restLevel = 0.12 {"hint":"Rest Level: how faint a glow every rung keeps once it has cooled, for as long as its anchor is live, so ripples never fully vanish and a beat swells from this instead of popping in from nothing. Rung n holds this x Brightness Falloff^n. 0 = rungs go out as before.", "widget":"slider", "min":0, "max":0.4, "step":0.01}'
+    - '// @input float planeEdgeFeatherCm = 6 {"hint":"Width (cm) of the soft fade at the edge of the plane. Rungs never hard-cut.", "widget":"slider", "min":1, "max":20, "step":0.5}'
+    - '// @input float obstacleRunUpCm = 2.5 {"hint":"How far (cm) a rung runs into an obstacle before it erodes softly away.", "widget":"slider", "min":1, "max":4, "step":0.25}'
+    - '// @ui {"widget":"separator"}'
+    - '// @input float brightness = 0.2 {"hint":"Master brightness. Scales the peak opacity of every ripple (additive display: higher = more visible, but too high washes out).", "widget":"slider", "min":0.03, "max":1, "step":0.01}'
+    - "// @input float maxRippleOpacity = 0.3 {\"hint\":\"Max Ripple Opacity: hard ceiling on any rung's opacity, whatever the brightness.\", \"widget\":\"slider\", \"min\":0.05, \"max\":1, \"step\":0.01}"
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"Colour (owned by this script; the RippleRung material colour is overwritten every frame and unused)"}'
+    - '// @input vec3 lowColor = {1,0.35,0.5} {"hint":"Colour when low (bass) energy dominates.", "widget":"color"}'
+    - '// @input vec3 midColor = {0.3,1,0.7} {"hint":"Colour when mid energy dominates.", "widget":"color"}'
+    - '// @input vec3 highColor = {0.45,0.6,1} {"hint":"Colour when high (treble) energy dominates.", "widget":"color"}'
+    - '// @input string colourMode = "dominant" {"hint":"Dominant: the loudest band picks the colour. Blend: average all three (tends toward gray).", "widget":"combobox", "values":[{"label":"Dominant", "value":"dominant"}, {"label":"Blend", "value":"blend"}]}'
+    - '// @input float dominance = 4 {"hint":"Dominant mode: higher = the loudest band wins more clearly. 1 = plain blend.", "widget":"slider", "min":1, "max":8, "step":0.25}'
+    - '// @input float saturation = 1.3 {"hint":"Saturation: pushes the colour away from gray. 1 = unchanged.", "widget":"slider", "min":0.5, "max":2, "step":0.05}'
+    - '// @input float colourSmoothingSec = 0.25 {"hint":"Seconds the colour takes to ease to a new hue (stops flicker).", "widget":"slider", "min":0.05, "max":1, "step":0.05}'
+    - '// @input float sectorDeg = 38 {"hint":"Half-angle (degrees) of the forward sector the rungs spread across.", "widget":"slider", "min":15, "max":60, "step":1}'
+    - '// @input float directionOffsetDeg {"hint":"Extra rotation (degrees) added to the away-from-user direction. 0 = straight away from the user.", "widget":"slider", "min":-90, "max":90, "step":1}'
+    - '// @input float archCm = 3.5 {"hint":"How much the ends of each rung lag behind its centre (cm): the gentle arch.", "widget":"slider", "min":0, "max":10, "step":0.25}'
+    - '// @input float stripThicknessCm = 0.9 {"hint":"Thickness (cm) of the flat strips that make up each rung.", "widget":"slider", "min":0.3, "max":3, "step":0.1}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Legacy (does nothing while Scan and Strips are on)"}'
+    - '// @ui {"widget":"label", "label":"Straight shadow: Scan off and Wave Field off (Feather also shapes the splash)"}'
+    - "// @input float shadowWiden = 0.12 {\"hint\":\"How much the interruption behind an obstacle widens with distance (0 = exactly the obstacle's width).\", \"widget\":\"slider\", \"min\":0, \"max\":0.4, \"step\":0.01}"
+    - "// @input float shadowFeatherCm = 3 {\"hint\":\"Softness (cm) of the edges of the interruption behind an obstacle. The soft edge lies outside the obstacle's width, which stays dark.\", \"widget\":\"slider\", \"min\":1, \"max\":8, \"step\":0.5}"
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"Wave field (waves bend round obstacles and fill back in behind them): Scan off"}'
+    - '// @input bool useWaveField {"hint":"On: each wave takes the shortest way round obstacles, so it lags and bends behind them, and its shadow follows their real shape. Off: straight rungs with the strip shadow above."}'
+    - '// @input float waveBend = 1 {"hint":"Wave Bend: how far a rung hangs back behind an obstacle. 1 = true to the distance travelled, 0 = no bending, higher exaggerates it.", "widget":"slider", "min":0, "max":4, "step":0.1}'
+    - '// @input float waveShadowCm = 2 {"hint":"Wave Shadow (cm): extra travel round an obstacle at which the shadow is darkest. Smaller = a darker, longer shadow; larger = it fills back in sooner.", "widget":"slider", "min":0.5, "max":8, "step":0.25}'
+    - '// @input float waveShadowFloor = 0.15 {"hint":"Wave Shadow Floor: brightness left in the darkest part of the shadow (0 = none, 1 = no shadow).", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"Obstacle splash (a wave brightens where it meets an obstacle): Scan and Strips off"}'
+    - "// @input float splashGain = 1.5 {\"hint\":\"Splash Gain: extra brightness at the contact, as a multiple of the rung's own brightness (0 = no splash, 1.5 = 2.5x as bright).\", \"widget\":\"slider\", \"min\":0, \"max\":4, \"step\":0.05}"
+    - "// @input float splashMaxOpacity = 0.6 {\"hint\":\"Splash Max Opacity: ceiling on a splashing rung's opacity. Max Ripple Opacity still caps the rest of the rung.\", \"widget\":\"slider\", \"min\":0.05, \"max\":1, \"step\":0.01}"
+    - "// @input float splashWidthCm = 3.5 {\"hint\":\"Splash Width (cm): how far out from the obstacle's edge the brightening reaches (never inside it or in its shadow). Also how early the crash starts to rise.\", \"widget\":\"slider\", \"min\":1, \"max\":10, \"step\":0.5}"
+    - "// @input float splashSec = 0.6 {\"hint\":\"Splash Duration (seconds): how long the brightening lasts after a rung lights. It never outlasts the rung's own cooldown.\", \"widget\":\"slider\", \"min\":0.1, \"max\":2, \"step\":0.05}"
+    - '// @input float splashEnergyInfluence = 1 {"hint":"Splash Energy Influence: 0 = every splash is full strength; 1 = a light tap splashes in proportion to its energy, a strong beat splashes fully.", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @ui {"widget":"group_end"}'

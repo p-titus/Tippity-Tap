@@ -1,0 +1,111 @@
+- !<AssetImportMetadata/8495d409-50e5-4fcb-a06f-2272a608239e>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 7fa0ee5e-1ecd-497b-8355-05509768ff54
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 7fa0ee5e-1ecd-497b-8355-05509768ff54
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> d02908b8-2833-49ea-b67b-5103c458ad99
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/d02908b8-2833-49ea-b67b-5103c458ad99>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 2a0e6d60-4127-44ba-8afc-4b76be38d444
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    afterPickSeconds: false
+    analysis: false
+    distanceCm: false
+    dropCm: false
+    fadeSeconds: false
+    flipPalm: false
+    gapCm: false
+    head: false
+    iconSizeCm: false
+    micIcon: false
+    palmHoldSeconds: false
+    palmUpLevel: false
+    palmUpRecall: false
+    pillHeightCm: false
+    pillWidthCm: false
+    showSeconds: false
+    song1Icon: false
+    song2Icon: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - analysis: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      head: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      micIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      song1Icon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      song2Icon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      pillWidthCm: 4.400000
+      pillHeightCm: !<float> 3.000000
+      iconSizeCm: 1.800000
+      gapCm: !<float> 1.000000
+      distanceCm: !<float> 60.000000
+      dropCm: !<float> 12.000000
+      showSeconds: !<float> 6.000000
+      afterPickSeconds: !<float> 2.000000
+      fadeSeconds: 0.400000
+      palmUpRecall: true
+      palmUpLevel: 0.750000
+      palmHoldSeconds: 0.350000
+      flipPalm: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">RipplesSourcePicker - three icon pills that choose the audio source</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input AssignableType_1 analysis {"hint":"The RipplesAudioAnalysis component whose source the pills choose."}'
+    - "// @input SceneObject head {\"hint\":\"The user's head / camera object (the row is placed in front of it).\"}"
+    - '// @input Asset.Texture micIcon {"hint":"Icon for the microphone pill (mic.png)."}'
+    - '// @input Asset.Texture song1Icon {"hint":"Icon for the first song, Love And Loss (music_note.png)."}'
+    - '// @input Asset.Texture song2Icon {"hint":"Icon for the second song, Room (music_note_2.png)."}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Look"}'
+    - '// @input float pillWidthCm = 4.4 {"hint":"Pill width in cm.", "widget":"slider", "min":2, "max":8, "step":0.1}'
+    - '// @input float pillHeightCm = 3 {"hint":"Pill height in cm. A pill is as round at the ends as it is tall.", "widget":"slider", "min":1.5, "max":6, "step":0.1}'
+    - '// @input float iconSizeCm = 1.8 {"hint":"Icon size in cm.", "widget":"slider", "min":0.5, "max":4, "step":0.1}'
+    - '// @input float gapCm = 1 {"hint":"Gap between pills in cm.", "widget":"slider", "min":0, "max":3, "step":0.1}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Placement"}'
+    - '// @input float distanceCm = 60 {"hint":"How far in front of the head the row appears, in cm.", "widget":"slider", "min":30, "max":120, "step":1}'
+    - '// @input float dropCm = 12 {"hint":"How far below eye level the row appears, in cm (negative = above).", "widget":"slider", "min":-20, "max":40, "step":1}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Show and hide"}'
+    - '// @input float showSeconds = 6 {"hint":"Seconds the row stays visible after it appears.", "widget":"slider", "min":2, "max":20, "step":0.5}'
+    - '// @input float afterPickSeconds = 2 {"hint":"Seconds the row stays visible after you pick a source.", "widget":"slider", "min":0.5, "max":5, "step":0.5}'
+    - '// @input float fadeSeconds = 0.4 {"hint":"Seconds for the fade in and fade out.", "widget":"slider", "min":0.1, "max":1.5, "step":0.05}'
+    - '// @input bool palmUpRecall = true {"hint":"Bring the row back with a palm-up hand (Specs). The preview has no hands: press M there."}'
+    - '// @input float palmUpLevel = 0.75 {"hint":"How level the palm must be to count as palm-up (0.5 = loose, 0.95 = very flat).", "widget":"slider", "min":0.5, "max":0.95, "step":0.01}'
+    - '// @input float palmHoldSeconds = 0.35 {"hint":"Seconds the palm must stay up before the row appears.", "widget":"slider", "min":0.1, "max":1, "step":0.05}'
+    - '// @input bool flipPalm {"hint":"Turn on if palm-up does not trigger but palm-down does (flips which side counts as the palm)."}'
+    - '// @ui {"widget":"group_end"}'

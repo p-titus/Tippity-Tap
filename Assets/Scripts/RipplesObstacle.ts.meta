@@ -1,0 +1,49 @@
+- !<AssetImportMetadata/a578046d-d6ef-4657-85db-873078d52dc6>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 57237156-e8c8-4cbb-bf0c-9a6f773c1369
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 57237156-e8c8-4cbb-bf0c-9a6f773c1369
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> eba6c99e-c653-4954-858c-c3fe4cfb00d8
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/eba6c99e-c653-4954-858c-c3fe4cfb00d8>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 6ed608f3-2d63-4f62-b8d6-c429a0a35b22
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    shape: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - shape: circle
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">RipplesObstacle - footprint of one obstacle</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @input string shape = "circle" {"hint":"Footprint shape. Size is measured from the outline children, so just edit the outline.", "widget":"combobox", "values":[{"label":"Circle", "value":"circle"}, {"label":"Rectangle", "value":"rect"}]}'
