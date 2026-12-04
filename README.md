@@ -16,9 +16,15 @@ Pick one with a palm-up gesture and the source picker:
 1. Open `Specs_Ripples_Updated.esproj` in Lens Studio 5.25 or newer.
 2. Preview it in Lens Studio, or send it to Spectacles.
 
-The folder and project file keep the old name. The script and component names (`RipplesMain` and the other `Ripples*` scripts) are unchanged.
+The project file keeps the old name. The script and component names (`RipplesMain` and the other `Ripples*` scripts) are unchanged.
 
 ## Credits
 
 - Music: "HHD_Room_Mix_01" and "HHD_LoveAndLoss_Mix_01" by Eimear MacCarrick, used with permission. All rights reserved; please do not reuse the audio.
 - Built on Snap's Spectacles Interaction Kit, Spectacles UI Kit, Leaf (testing), Motion, Icons, Reflective Glitter and Transition Mat packages. Each keeps its own licence.
+
+## License
+
+The code, shaders and documentation written for this project are released under the [MIT License](LICENSE).
+
+The license does **not** cover the music in `Assets/Audio/` (all rights reserved, see Credits) or the third-party packages and files, which keep their own terms.
