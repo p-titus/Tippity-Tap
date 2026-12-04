@@ -9,7 +9,7 @@ A Lens Studio project for Snap Spectacles. Tap on any real surface, such as a de
 Pick one with a palm-up gesture and the source picker:
 
 - **Microphone**: the ripples respond to the sound around you.
-- **Room** and **Love And Loss**: two bundled music loops.
+- **Room** and **Love And Loss**: two bundled music loops composed by Eimear MacCarrick.
 
 ## Open the project
 
@@ -20,10 +20,12 @@ The project file keeps the old name. The script and component names (`RipplesMai
 
 ## Credits
 
-- Music: "HHD_Room_Mix_01" and "HHD_LoveAndLoss_Mix_01" by Eimear MacCarrick, used with permission. All rights reserved; please do not reuse the audio.
+- Music: "HHD_Room_Mix_01" and "HHD_LoveAndLoss_Mix_01", composed by Eimear MacCarrick. Rights held by Phoebe Titus. All rights reserved; please do not reuse the audio.
 - Built on Snap's Spectacles Interaction Kit, Spectacles UI Kit, Leaf (testing), Motion, Icons, Reflective Glitter and Transition Mat packages. Each keeps its own licence.
 
 ## License
+
+Copyright (c) 2026 Phoebe Titus.
 
 The code, shaders and documentation written for this project are released under the [MIT License](LICENSE).
 
