@@ -2710,17 +2710,17 @@
       useObjectProbe: true
       probeSpacingCm: !<float> 3.000000
       probesPerFrame: !<float> 8.000000
-      objectMinHeightCm: !<float> 3.000000
+      objectMinHeightCm: 3.300000
       edgeDropCm: !<float> 4.000000
       useScan: true
       waveWrapCm: !<float> 2.000000
       stopFeatherCm: !<float> 2.000000
-      stopPastCm: 0.500000
+      stopPastCm: 1.500000
       sweepMinSec: 0.600000
       sweepMaxSec: 1.500000
       useStrips: true
       stripMaterial: !<reference.Material> b11ca733-f6a9-4796-bc44-7694223d07c8
-      stripFootCm: 5.750000
+      stripFootCm: !<float> 6.000000
       crestMinCm: !<float> 1.000000
       crestMaxCm: !<float> 5.000000
       fanCrestFalloff: 0.800000

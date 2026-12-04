@@ -252,5 +252,5 @@
       value: 1.720000
     topColour:
       typeIdx: 4
-      value: {x: 0.848234, y: 0.469535, z: 1.000000}
+      value: {x: 0.975814, y: 0.589822, z: 0.909834}
   Pass: !<reference> ee4164a9-dc0d-425b-a25a-68d1fb2ece6c
